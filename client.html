@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="client.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <menu>
+      <div class="alarm">
+        <img
+          src="C:\Users\user\Desktop\Icônes - Lordicon_files.gif"
+          alt="notification"
+        />
+        <img src="" alt="deconnecté" />
+      </div>
+    </menu>
+    
+    <main>
+        <div class="profile-container">
+            <h1> <strong> Mme mpaguie </strong></h1>
+            <p>N° client: xxxxxx</p>
+
+            <img id="profile-pic" src="https://static.vecteezy.com/system/resources/previews/002/318/271/non_2x/user-profile-icon-free-vector.jpg" alt="Photo de profil">
+
+            <input type="file" id="file-input" accept="image/*">
+            <label for="file-input" class="change-button">Changer la photo</label>
+        </div>
+    </main>
+    <div class="rectangle">
+      <div class = "barre1" style="margin-bottom: 10px; margin-right: 10px; " ><img src="" alt="logo" style=" margin-right: 10px; " /> <a style="text-decoration: none;" href="">parametre du compte</a> <br /></div>
+      <div class = "barre" style=" margin-right: 10px; "><img src="" alt="logo" style=" margin-right: 10px; " /><a href="">Document et relévé</a><br /></div>
+      <div class = "barre" style=" margin-right: 10px; "><img src="" alt="logo" style=" margin-right: 10px; " /> <a href="">Demande</a><br /></div>
+      <div class = "barre" ><img src="" alt="ogo" style=" margin-right: 10px; " /> <a href="">Parrainage</a><br /></div>
+    </div>
+    <div class="info">
+      <a>information et mentions légal</a>
+    </div>
+    <footer>
+        <div class="nav-item">
+            <span  style="margin-right: 20px;"><a href="alpha.html">Logo</a></span>
+            <span  style="margin-right: 20px;"><a href="contact.html">Contact</a></span>
+            <span  style="margin-right: 20px;"><a href="paiement.html">Paiement</a></span>
+            <span  style="margin-right: 20px;"><a href="client.html" >Profil</a></span>
+
+        </div>
+    </footer>
+  <script>
+    const fileInput = document.getElementById('file-input');
+    const profilePic = document.getElementById('profile-pic');
+
+    fileInput.addEventListener('change', function () {
+      const file = fileInput.files[0];
+      if (file && file.type.startsWith('image/')) {
+        const reader = new FileReader();
+        reader.onload = function (e) {
+          profilePic.src = e.target.result;
+        };
+        reader.readAsDataURL(file);
+      }
+    });
+  </script>
+  </body>
+</html>

@@ -1,0 +1,109 @@
+
+*{
+    color: black;
+    font-family: "Koulen", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+body{
+    background-color: white;
+    margin: 0;
+
+}
+
+menu {
+    text-align: right;
+    padding: 20px;
+}
+main{
+    text-align: center;
+    margin-bottom: 20px;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+
+}
+
+.rectangle { 
+    padding: 20px;
+    border-radius: 15px;
+    border: solid 1px #a4a4a4;
+    margin: 20px;
+}
+
+.barre, .barre a{
+    
+    border-top: 1.5px solid #ddd;
+    padding-top: 10px;
+    font-size: 14px;
+    color: #333;
+    text-decoration: none;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+.info{
+    border-radius: 10px;
+    border: 1px solid #d2d2d2;
+    padding: 10px;
+    margin: 20px;
+}
+footer{
+    padding: 10px;
+    background-color: #2B3F9A;
+}
+.nav-item, .nav-item a{
+    text-decoration: none;
+    color: white;
+    text-align: center;
+}
+
+    .profile-container {
+      background: white;
+      padding: 30px;
+      border-radius: 40px;
+      width: 100%;
+      text-align: center;
+
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      background: linear-gradient(to bottom, rgb(255, 255, 255) 50%, #D0D7F6 50%);
+    }
+
+    #profile-pic {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid #2B3F9A;
+      margin-bottom: 15px;
+    }
+
+    #file-input {
+      display: none;
+    }
+
+    .change-button {
+      background-color: #2B3F9A;
+      color: white;
+      padding: 8px 16px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 14px;
+      margin-bottom: 25px;
+      transition: background-color 0.3s ease;
+    }
+
+    .change-button:hover {
+      background-color: #1a1f76;
+    }
+
+    .user-info {
+      text-align: center;
+      font-size: 16px;
+    }
+
+    .user-info p {
+      margin: 5px 0;
+    }
